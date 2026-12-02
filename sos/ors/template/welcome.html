@@ -1,0 +1,49 @@
+
+{% include "./header.html" %}
+
+<div class="container">
+
+    <div class="d-flex justify-content-center align-items-center"
+         style="min-height: 75vh;">
+
+        <div class="text-center">
+
+            <h6 class="text-primary fw-bold mb-3">
+                ONLINE RESULT SYSTEM
+            </h6>
+
+            <h1 class="fw-bold mb-3">
+                Welcome to ORS
+            </h1>
+
+            <p class="text-muted fs-5 mb-4">
+                Your simple way to manage academic records and results.
+            </p>
+
+            <div class="d-flex justify-content-center align-items-center mb-4">
+                <div class="bg-primary rounded"
+                     style="width: 45px; height: 3px;">
+                </div>
+
+                <div class="bg-secondary rounded mx-2"
+                     style="width: 10px; height: 3px;">
+                </div>
+
+                <div class="bg-primary rounded"
+                     style="width: 45px; height: 3px;">
+                </div>
+            </div>
+
+            {% if form.message %}
+                <div class="alert alert-success d-inline-block px-4 py-2 mb-0">
+                    {{ form.message }}
+                </div>
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+
+{% include "./footer.html" %}
