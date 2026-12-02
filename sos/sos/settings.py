@@ -84,7 +84,7 @@ WSGI_APPLICATION = "sos.wsgi.application"
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'grand_master',
+        'NAME': 'baba_rohan',
         'USER': 'root',
         'PASSWORD': 'root',
         'HOST': 'host.docker.internal',
